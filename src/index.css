@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-white text-gray-800 font-sans;
+}
+
+.pastel-bg {
+  background:
+    radial-gradient(
+      circle at 20% 30%,
+      rgba(255, 236, 179, 0.6),
+      transparent 40%
+    ),
+    radial-gradient(
+      circle at 80% 20%,
+      rgba(187, 222, 251, 0.6),
+      transparent 40%
+    ),
+    radial-gradient(
+      circle at 60% 80%,
+      rgba(200, 230, 201, 0.6),
+      transparent 40%
+    ),
+    #f9fafb;
+}
